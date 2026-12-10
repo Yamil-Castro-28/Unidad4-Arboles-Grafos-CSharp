@@ -1,0 +1,18 @@
+## Visual Studio and .NET build output
+.vs/
+bin/
+obj/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Test and coverage output
+TestResults/
+coverage/
+
+## Operating-system files
+.DS_Store
+Thumbs.db
