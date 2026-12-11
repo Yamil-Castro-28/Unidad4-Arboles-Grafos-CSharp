@@ -30,7 +30,6 @@ Incluye:
 - Consulta de los vecinos de un vértice.
 - Recorrido en profundidad (DFS).
 - Recorrido en anchura (BFS).
-- Explicación de la diferencia entre DFS y BFS.
 - Validación de entradas y prevención de vértices o aristas duplicadas.
 
 ## Requisitos
