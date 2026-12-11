@@ -1,5 +1,13 @@
 using System;
 
+// Instituto Tecnologico de Parral
+// Materia: Estructura de Datos
+// Unidad 4 - Estructuras no lineales: arboles y grafos
+// Programa 14: Arbol binario de busqueda
+// Autores:
+// Jesus Yamil Castro Cano
+// Gabriel Angel Avalos Silva
+
 namespace ExamenUnidad4Arbol
 {
     class Nodo
@@ -159,6 +167,12 @@ namespace ExamenUnidad4Arbol
         {
             ArbolBinarioBusqueda arbol = new ArbolBinarioBusqueda();
             int opcion;
+
+            Console.WriteLine("INSTITUTO TECNOLOGICO DE PARRAL");
+            Console.WriteLine("Estructura de Datos - Unidad 4");
+            Console.WriteLine("Autores:");
+            Console.WriteLine("Jesus Yamil Castro Cano");
+            Console.WriteLine("Gabriel Angel Avalos Silva");
 
             do
             {
