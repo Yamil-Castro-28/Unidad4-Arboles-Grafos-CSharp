@@ -1,6 +1,14 @@
 using System;
 using System.Collections.Generic;
 
+// Instituto Tecnologico de Parral
+// Materia: Estructura de Datos
+// Unidad 4 - Estructuras no lineales: arboles y grafos
+// Programa 15: Grafo no dirigido
+// Autores:
+// Jesus Yamil Castro Cano
+// Gabriel Angel Avalos Silva
+
 namespace ExamenUnidad4Grafo
 {
     class Grafo
@@ -157,6 +165,12 @@ namespace ExamenUnidad4Grafo
             Grafo grafo = new Grafo();
             int opcion;
 
+            Console.WriteLine("INSTITUTO TECNOLOGICO DE PARRAL");
+            Console.WriteLine("Estructura de Datos - Unidad 4");
+            Console.WriteLine("Autores:");
+            Console.WriteLine("Jesus Yamil Castro Cano");
+            Console.WriteLine("Gabriel Angel Avalos Silva");
+
             do
             {
                 Console.WriteLine("\n--- GRAFO NO DIRIGIDO ---");
@@ -165,7 +179,6 @@ namespace ExamenUnidad4Grafo
                 Console.WriteLine("3. Mostrar vecinos");
                 Console.WriteLine("4. Recorrido DFS");
                 Console.WriteLine("5. Recorrido BFS");
-                Console.WriteLine("6. Diferencia entre DFS y BFS");
                 Console.WriteLine("0. Salir");
                 opcion = LeerEntero("Opcion: ");
 
@@ -203,15 +216,6 @@ namespace ExamenUnidad4Grafo
                     case 5:
                         string inicioBFS = LeerTexto("Vertice inicial: ");
                         MostrarRecorrido("BFS", grafo.RecorridoBFS(inicioBFS));
-                        break;
-
-                    case 6:
-                        Console.WriteLine(
-                            "DFS profundiza por una rama antes de retroceder "
-                            + "y usa una pila o recursion.");
-                        Console.WriteLine(
-                            "BFS visita primero los vertices cercanos por "
-                            + "niveles y usa una cola.");
                         break;
 
                     case 0:
